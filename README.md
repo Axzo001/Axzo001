@@ -63,8 +63,8 @@
 
 <!-- SCRAMBLE_START -->
 ```text
-📅 2026-12-27 › 3x3 WCA Scramble
-F2 L D' F B2 L B2 F D R' L' D2 B2 D2 L' B2 R2 F B' R2 L'
+📅 2026-12-28 › 3x3 WCA Scramble
+L' F2 U2 B' L' U2 B2 U2 L B F D B' F U2 D2 L R B L' R2
 ```
 <!-- SCRAMBLE_END -->
 
